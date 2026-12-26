@@ -238,22 +238,6 @@
       "id": 14
     },
     {
-      "uuid": "925f6ec9-90e2-4bca-ba2d-b1ba44674cf0",
-      "name": "MCJPG Games",
-      "type": "小游戏",
-      "version": "26.2",
-      "icon": "https://mcjpg.org/logo.png",
-      "description": "MCJPG托管小游戏服务器\n好吃又好玩，无需正版",
-      "link": "https://qm.qq.com/q/6LQCSaQ1J6",
-      "ip": "play.mcjpg.org",
-      "userid": "f6049bd4-9b98-4261-bf16-dc80830a7965",
-      "picture": [
-        "https://image.mcjpg.org/file/1785774463911_34152a1395b631e4e93a3ebc56814c41_720.png"
-      ],
-      "owner_name": "Zhu_Yuxuan",
-      "id": 15
-    },
-    {
       "uuid": "583f2357-8cec-4fe9-8903-cd5028142a90",
       "name": "Cold Mouse",
       "type": "群组服",
@@ -270,7 +254,7 @@
         "https://image.mcjpg.org/file/1781758677763_cm_art_build.png"
       ],
       "owner_name": "Shimamura-Tako",
-      "id": 16
+      "id": 15
     },
     {
       "uuid": "d98f84a7-6077-4a17-89a9-6d7a036d6d74",
@@ -287,7 +271,7 @@
         "https://img.remit.ee/api/file/CAACAgUAAyEGAASHRsPbAAEYwuxqdcUmw3Ffx8QuU9fM68hDtNhDbAACMSYAAvmbsFfnaLhtTZCGDj0E.webp"
       ],
       "owner_name": "jaing",
-      "id": 17
+      "id": 16
     },
     {
       "uuid": "52480d02-8bad-43f8-81b4-4a2b04b75de6",
@@ -305,7 +289,7 @@
         "https://cdn.starfallplain.cn/images/original/landscape/20260816_234150_8363.jpg"
       ],
       "owner_name": "ran",
-      "id": 18
+      "id": 17
     },
     {
       "uuid": "8c9f6a63-0a14-4f3f-9cbb-678bd840ac5d",
@@ -319,7 +303,7 @@
       "userid": "81bf81a0-1cab-4b28-8f15-270b286fc463",
       "picture": [],
       "owner_name": "qxnNetwork",
-      "id": 19
+      "id": 18
     },
     {
       "uuid": "f7b9acfc-eba4-4502-beb5-585fb21da69b",
@@ -333,7 +317,7 @@
       "userid": "c8bb9fd9-2d86-490e-862e-bb7d6ad172d9",
       "picture": [],
       "owner_name": "Fhy",
-      "id": 20
+      "id": 19
     }
   ]
 }
